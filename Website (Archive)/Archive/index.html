@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087da5">
+  <meta name="description" content="Poseidon Pool Care — reliable pool cleaning, water testing and ongoing pool maintenance. Request a pool care quote.">
+  <title>Poseidon Pool Care · Divine care for your pool</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #122b38;
+      --white: #fff;
+      --blue: #087da5;
+      --blue-deep: #075a7c;
+      --blue-soft: #55b9d5;
+      --blue-tint: #e7f6fb;
+      --aqua: #c9edf4;
+      --grey: #e5ecef;
+      --grey-text: #62747c;
+      --sand: #f8fbfc;
+      --shadow: 0 22px 55px rgba(10, 64, 85, .10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { color: var(--ink); background: var(--white); font-family: Inter, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid var(--blue-soft); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }
+
+    header { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 17px 6vw; border-bottom: 1px solid var(--grey); background: rgba(255,255,255,.94); backdrop-filter: blur(14px); }
+    .logo { display: flex; font: 600 1.48rem/1.1 Fraunces, serif; text-decoration: none; letter-spacing: -.03em; white-space: nowrap; }
+    .logo span { color: var(--blue); font-style: italic; }
+    nav { display: flex; align-items: center; gap: 30px; font-size: .92rem; font-weight: 600; }
+    .nav-links { display: flex; gap: 30px; }
+    nav a { text-decoration: none; position: relative; }
+    .nav-links a::after { content: ""; position: absolute; left: 0; bottom: -7px; width: 0; height: 2px; background: var(--blue); transition: width .2s ease; }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-cta, .btn-primary { display: inline-flex; justify-content: center; align-items: center; border: 0; border-radius: 999px; background: var(--ink); color: white; padding: 12px 22px; text-decoration: none; font-weight: 700; transition: background .2s ease, transform .2s ease; }
+    .nav-cta:hover, .btn-primary:hover { background: var(--blue); transform: translateY(-1px); }
+    @media (max-width: 760px) { header { padding: 15px 5vw; } .nav-links { display: none; } nav { gap: 0; } }
+
+    .hero { 
+      position: relative; 
+      overflow: hidden; 
+      padding: 6vh 6vw 6vh; 
+      background: linear-gradient(135deg, rgba(251, 254, 255, 0.88) 0%, rgba(234, 248, 252, 0.78) 100%), url("https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=2200&q=85") center/cover no-repeat; 
+      text-align: center; 
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: .9fr 1.1fr; gap: 5vw; align-items: center; max-width: 1280px; margin: 0 auto; }
+    .eyebrow, .section-label { display: block; color: var(--blue); font: 700 .75rem/1.4 "Space Mono", monospace; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 18px; }
+    h1, h2, h3, .service-name { font-family: Fraunces, serif; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5.2rem); font-weight: 500; line-height: 1.02; letter-spacing: -.04em; max-width: 620px; margin: 0 auto; }
+    h1 em { color: var(--blue); font-weight: 300; }
+    .hero-copy { color: var(--grey-text); font-size: 1.06rem; max-width: 440px; margin-top: 24px; }
+    .hero-note { align-items: center; gap: 10px; margin-top: 15px; margin-bottom: 30px; color: var(--blue-deep); font-size: .88rem; font-weight: 600; }
+    .hero-note::before { content: "✦ "; color: var(--blue); font-size: 1.1rem; }
+    .hero-image { min-height: 510px; border-radius: 28px; background: linear-gradient(180deg, rgba(7,65,91,.02), rgba(7,65,91,.14)), url("https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=1500&q=85") center/cover; box-shadow: var(--shadow); }
+    @media (max-width: 1000px) { .hero { padding: 9vh 5vw 10vh; } .hero-grid { grid-template-columns: 1fr; gap: 32px; } .hero-image { min-height: 360px; } }
+    @media (max-width: 560px) { .hero-image { min-height: 260px; border-radius: 20px; } }
+
+    .quote-card { border: 1px solid rgba(8,125,165,.14); border-radius: 26px; padding: 30px; background: rgba(255,255,255,.9); box-shadow: var(--shadow); }
+    .quote-card h2 { color: var(--blue); font-size: 1.65rem; font-weight: 600; margin-bottom: 8px; }
+    .quote-intro { color: var(--grey-text); font-size: .9rem; margin-bottom: 22px; }
+    .progress { display: flex; gap: 7px; margin-bottom: 25px; }
+    .progress span { height: 4px; flex: 1; border-radius: 10px; background: var(--grey); }
+    .progress span.active { background: var(--blue); }
+    .step { display: none; }
+    .step.active { display: block; animation: appear .22s ease; }
+    @keyframes appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    .step-kicker { display: block; color: var(--grey-text); font: 700 .68rem "Space Mono", monospace; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 9px; }
+    .step h3 { font-size: clamp(1.35rem, 2.5vw, 1.75rem); line-height: 1.2; font-weight: 500; margin-bottom: 20px; }
+    .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .choice { text-align: left; border: 1px solid var(--grey); border-radius: 12px; background: white; color: var(--ink); padding: 14px; cursor: pointer; font-weight: 600; transition: .18s ease; }
+    .choice:hover, .choice.selected { border-color: var(--blue); background: var(--blue-tint); }
+    .choice.selected { box-shadow: inset 0 0 0 1px var(--blue); }
+    .field-stack { display: grid; gap: 14px; }
+    .field { display: grid; gap: 6px; color: var(--grey-text); font-size: .8rem; font-weight: 700; }
+    .field input, .field select, .field textarea { width: 100%; min-width: 0; border: 1px solid var(--grey); border-radius: 10px; padding: 12px 13px; color: var(--ink); background: white; font-size: .94rem; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: 0; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(8,125,165,.1); }
+    .check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 12px 0 18px; }
+    .check { display: flex; align-items: center; gap: 9px; border: 1px solid var(--grey); border-radius: 10px; padding: 10px; color: var(--ink); font-size: .82rem; font-weight: 600; cursor: pointer; }
+    .check input { accent-color: var(--blue); width: 16px; height: 16px; }
+    .form-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 22px; }
+    .next { border: 0; border-radius: 999px; background: var(--ink); color: white; padding: 13px 25px; font-weight: 700; cursor: pointer; transition: background .2s ease; }
+    .next:hover { background: var(--blue); }
+    .back { border: 0; background: transparent; color: var(--grey-text); font-weight: 700; cursor: pointer; }
+    .form-message { color: var(--blue-deep); font-size: .88rem; margin-top: 12px; }
+    .fine-print { color: var(--grey-text); font-size: .75rem; margin-top: 14px; }
+
+    section.content { padding: 4vh 6vw; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-heading { max-width: 650px; margin-bottom: 22px; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.12; font-weight: 500; letter-spacing: -.02em; }
+    .section-intro { max-width: 650px; color: var(--grey-text); font-size: 1.02rem; margin-bottom: 30px; }
+    .promise { border-top: 1px solid var(--grey); }
+    .promise-grid { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--grey); gap: 1px; background: var(--grey); }
+    .promise-item { padding: 30px; background: white; transition: background .2s ease; }
+    .promise-item:hover { background: var(--blue-tint); }
+    .promise-number { display: block; color: var(--blue); font: 700 .72rem "Space Mono", monospace; margin-bottom: 22px; }
+    .promise-item h3 { font-size: 1.35rem; font-weight: 500; margin-bottom: 10px; }
+    .promise-item p { color: var(--grey-text); font-size: .91rem; }
+    @media (max-width: 800px) { .promise-grid { grid-template-columns: 1fr; } }
+
+    .services { border-top: 1px solid var(--grey); }
+    .service-row { display: flex; align-items: baseline; justify-content: space-between; gap: 30px; padding: 27px 14px; border-bottom: 1px solid var(--grey); position: relative; isolation: isolate; }
+    .service-row::before { content: ""; position: absolute; inset: 0; background: var(--blue-tint); transform: scaleX(0); transform-origin: left; transition: transform .3s ease; z-index: -1; }
+    .service-row:hover::before { transform: scaleX(1); }
+    .service-name { font-size: clamp(1.35rem, 2.8vw, 1.9rem); font-weight: 500; }
+    .service-desc { color: var(--grey-text); font-size: .92rem; max-width: 390px; text-align: right; }
+    @media (max-width: 700px) { .service-row { display: grid; gap: 6px; padding: 22px 8px; } .service-desc { text-align: left; } }
+
+    .about { border-top: 1px solid var(--grey); }
+    .about-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 8vw; align-items: center; }
+    .about-copy p { color: var(--grey-text); margin: 0 0 17px; max-width: 540px; }
+    .about-image { min-height: 390px; border-radius: 20px; background: url("https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=85") center/cover; }
+    .fact-list { list-style: none; margin-top: 20px; }
+    .fact-list li { display: flex; justify-content: space-between; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--grey); font-size: .88rem; }
+    .fact-list li:first-child { border-top: 1px solid var(--grey); }
+    .fact-list span:first-child { color: var(--grey-text); }
+    @media (max-width: 800px) { .about-grid { grid-template-columns: 1fr; gap: 32px; } .about-image { min-height: 280px; } }
+
+    .cta { border-top: 1px solid var(--grey); text-align: center; padding: 12vh 6vw; background: linear-gradient(180deg, white, #f0faff); }
+    .cta h2 { max-width: 720px; margin: 0 auto 30px; font-size: clamp(2.3rem, 5.7vw, 4rem); font-weight: 400; line-height: 1.1; }
+    .cta h2 em { color: var(--blue); font-weight: 300; }
+    .cta p { color: var(--grey-text); margin: 0 auto 26px; max-width: 500px; }
+    footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding: 32px 6vw; border-top: 1px solid var(--grey); color: var(--grey-text); font-size: .82rem; }
+    footer .logo { color: var(--ink); font-size: 1.15rem; }
+    @media (max-width: 560px) { .quote-card { padding: 23px 18px; border-radius: 20px; } .choice-grid, .check-grid { grid-template-columns: 1fr; } section.content { padding: 7vh 5vw; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top" aria-label="Poseidon Pool Care home"><img src="logo.png" style=" width: 75px; height: auto;"><text style="padding-left: 15px; display: flex; align-items: center; justify-content: center;">POSEIDON <span> pool care</span></text></a>
+    <nav aria-label="Main navigation">
+      <div class="nav-links">
+        <a href="#standard">Our standard</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+      </div>
+      <a class="nav-cta" href="#contact">Get a quote</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <span class="eyebrow" style="margin-top: 4px;">Central Gold Coast Based</span>
+        <h1>Divine care for<br><em>your pool</em>.</h1>
+        <!--<p class="hero-copy">Enjoy your pool without the guesswork. Poseidon Pool Care helps keep your water inviting, your equipment looked after and your pool ready to enjoy.</p>
+        <p class="hero-note">Regular maintenance and one-off pool services</p>-->
+      </div>
+      <a class="btn-primary" href="#contact" style="margin-top: 48px;">Request a quote</a>
+    </section>
+
+    <section class="content promise" id="standard">
+      <div class="section-inner">
+        <span class="section-label">The Poseidon standard</span>
+        <h2 class="section-heading">Good pool care is more than clear water.</h2>
+        <p class="section-intro">A well-maintained pool should be enjoyable, dependable and easier to look after.</p>
+        <div class="promise-grid">
+          <article class="promise-item">
+            <span class="promise-number">01 / CONSISTENCY</span>
+            <h3>Reliable routine</h3>
+            <p>Regular visits and a considered maintenance routine help keep small pool-care jobs from becoming bigger surprises.</p>
+          </article>
+          <article class="promise-item">
+            <span class="promise-number">02 / ATTENTION</span>
+            <h3>Careful checks</h3>
+            <p>Water condition, visible cleanliness and pool equipment all matter. We take a practical, detail-focused approach.</p>
+          </article>
+          <article class="promise-item">
+            <span class="promise-number">03 / CLARITY</span>
+            <h3>Clear communication</h3>
+            <p>You should know what has been checked, what needs attention and what the next step is — without the jargon.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content services" id="services">
+      <div class="section-inner">
+        <span class="section-label">What we provide</span>
+        <h2 class="section-heading">Pool care services</h2>
+        <div class="service-row"><div class="service-name">Regular pool maintenance</div><p class="service-desc">Scheduled visits to help keep your pool clean, balanced and ready to enjoy.</p></div>
+        <div class="service-row"><div class="service-name">Pool cleaning</div><p class="service-desc">Skimming, brushing, vacuuming and general pool presentation for a fresh, tidy finish.</p></div>
+        <div class="service-row"><div class="service-name">Water testing & balancing</div><p class="service-desc">Water checks and appropriate adjustments based on your pool’s condition and requirements.</p></div>
+        <div class="service-row"><div class="service-name">Filter & equipment checks</div><p class="service-desc">Routine visual checks of accessible pool equipment and filtration components.</p></div>
+        <div class="service-row"><div class="service-name">One-off pool service</div><p class="service-desc">A once-off visit when your pool needs extra attention or you need a fresh start.</p></div>
+      </div>
+    </section>
+
+    <section class="content about" id="about">
+      <div class="section-inner about-grid">
+        <div class="about-copy">
+          <span class="section-label">About Poseidon</span>
+          <h2 class="section-heading">We are a local husband and wife team.</h2>
+          <p>Poseidon Pool Care is here to make looking after your pool feel straightforward. From routine cleaning to water checks and equipment inspections, the focus is on dependable service and clear advice.</p>
+          <p>Whether you need ongoing maintenance or a one-off visit, tell us a little about your pool and we’ll help work out the right next step.</p>
+        </div>
+        <div>
+          <div class="about-image" role="img" aria-label="Blue swimming pool surrounded by greenery"></div>
+          <ul class="fact-list">
+            <li><span>Speciality</span><span>Pool cleaning & maintenance</span></li>
+            <li><span>Service area</span><span>Central Gold Coast & Surrounds</span></li>
+            <li><span>Contact us</span><span>Via website form or email below</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="section-inner">
+        <h2>Ready for a pool that’s<br><em>ready when you are?</em></h2>
+        <p>Tell us a little about your pool and what you need.</p>
+        <form class="quote-card" id="quoteForm">
+          <div class="progress" aria-label="Quote form progress">
+            <span class="active"></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <!-- Get rid of continue button on first page, allow multiple selections on second -->
+
+          <div class="step active" data-step="1">
+            <span class="step-kicker">01 — Your pool</span>
+            <h3>What type of pool do you have?</h3>
+            <div class="choice-grid">
+              <button class="choice" type="button" data-field="poolType" data-value="Residential pool">Residential pool</button>
+              <button class="choice" type="button" data-field="poolType" data-value="Commercial / shared pool">Commercial / shared pool</button>
+              <button class="choice" type="button" data-field="poolType" data-value="Spa / plunge pool">Spa / plunge pool</button>
+              <button class="choice" type="button" data-field="poolType" data-value="Other / not sure">Other / not sure</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="2">
+            <span class="step-kicker">02 — The service</span>
+            <h3>What kind of help are you after?</h3>
+            <div class="choice-grid">
+              <button class="choice" type="button" data-field="serviceType" data-value="Regular maintenance">Pool cleaning and maintenance</button>
+              <button class="choice" type="button" data-field="serviceType" data-value="One-off pool clean">One-off pool clean</button>
+              <button class="choice" type="button" data-field="serviceType" data-value="Water testing and balancing">Water testing and chemical balancing</button>
+              <button class="choice" type="button" data-field="serviceType" data-value="Equipment inspection">Equipment inspection</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="3">
+            <span class="step-kicker">03 — Pool details</span>
+            <h3>A few details about your pool</h3>
+            <div class="field-stack">
+              <label class="field">Approximate pool size
+                <select name="poolSize" required>
+                  <option value="">Choose one</option>
+                  <option>Small — plunge / spa</option>
+                  <option>Standard backyard pool</option>
+                  <option>Large pool</option>
+                  <option>Commercial / shared pool</option>
+                  <option>Not sure</option>
+                </select>
+              </label>
+              <label class="field">Pool surface
+                <select name="surface">
+                  <option value="">Choose one (optional)</option>
+                  <option>Concrete</option><option>Fibreglass</option><option>Vinyl</option><option>Other / not sure</option>
+                </select>
+              </label>
+              <label class="field">How often would you like service?
+                <select name="frequency" required>
+                  <option value="">Choose one</option>
+                  <option>Weekly</option><option>Fortnightly</option><option>Monthly</option><option>One-off</option><option>Not sure — please advise</option>
+                </select>
+              </label>
+              <label class="field">Suburb
+                <input name="suburb" autocomplete="address-level2" placeholder="e.g. Burleigh Heads">
+              </label>
+            </div>
+          </div>
+
+          <div class="step" data-step="4">
+            <span class="step-kicker">04 — What needs doing?</span>
+            <h3>Which services would you like included?</h3>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox" name="extras" value="Water testing"> Water testing</label>
+              <label class="check"><input type="checkbox" name="extras" value="Water balancing"> Water balancing</label>
+              <label class="check"><input type="checkbox" name="extras" value="Skimming and surface clean"> Skimming and surface clean</label>
+              <label class="check"><input type="checkbox" name="extras" value="Vacuuming and brushing"> Vacuuming and brushing</label>
+              <label class="check"><input type="checkbox" name="extras" value="Basket cleaning"> Basket cleaning</label>
+              <label class="check"><input type="checkbox" name="extras" value="Filter and equipment check"> Filter and equipment check</label>
+              <label class="check"><input type="checkbox" name="extras" value="Not sure — assess my pool"> Not sure — assess my pool</label>
+            </div>
+            <label class="field">Anything else we should know?
+              <textarea name="notes" rows="3" placeholder="Tell us about the pool, access or any concerns."></textarea>
+            </label>
+          </div>
+
+          <div class="step" data-step="5">
+            <span class="step-kicker">05 — Your details</span>
+            <h3>Where can we send your quote?</h3>
+            <div class="field-stack">
+              <label class="field">Your name<input name="name" autocomplete="name" required></label>
+              <label class="field">Email address<input name="email" type="email" autocomplete="email" required></label>
+              <label class="field">Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+            </div>
+          </div>
+
+          <div class="step" data-step="done">
+            <span class="step-kicker">Enquiry prepared</span>
+            <h3>Thanks for the details.</h3>
+            <p class="form-message" id="formMessage">Your enquiry summary is ready to copy.</p>
+            <button class="next" type="button" id="copyEnquiry">Copy enquiry details</button>
+            <p class="fine-print">This starter website does not send enquiries yet. Connect your email or form service before publishing so requests reach your business.</p>
+          </div>
+
+          <div class="form-actions" id="formActions">
+            <button class="back" type="button" id="backBtn" hidden>← Back</button>
+            <button class="next" type="button" id="nextBtn" disabled>Continue</button>
+          </div>
+          <p class="fine-print" id="formHint">No obligation. We’ll use these details to understand what your pool needs. Details are kept secure and not sold.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#top">POSEIDON <span> pool care</span></a>
+    <div>© <span id="year"></span> Poseidon Pool Care</div>
+    <div>Divine care for your pool.</div>
+  </footer>
+
+  <script>
+    (() => {
+      const form = document.getElementById('quoteForm');
+      const steps = [...form.querySelectorAll('.step')];
+      const bars = [...form.querySelectorAll('.progress span')];
+      const next = document.getElementById('nextBtn');
+      const back = document.getElementById('backBtn');
+      const actions = document.getElementById('formActions');
+      const hint = document.getElementById('formHint');
+      let current = 1;
+      const answers = {};
+
+      function showStep(n) {
+        current = n;
+        steps.forEach(step => step.classList.toggle('active', step.dataset.step === String(n)));
+        bars.forEach((bar, i) => bar.classList.toggle('active', i < n));
+        back.hidden = n === 1 || n === 'done';
+        actions.hidden = n === 'done';
+        hint.hidden = n === 'done';
+        next.textContent = n === 5 ? 'Prepare enquiry' : 'Continue';
+        next.disabled = n === 1 ? !answers.poolType : n === 2 ? !answers.serviceType : false;
+      }
+
+      form.querySelectorAll('.choice').forEach(button => {
+        button.addEventListener('click', () => {
+          const field = button.dataset.field;
+          answers[field] = button.dataset.value;
+          button.parentElement.querySelectorAll('.choice').forEach(choice => choice.classList.toggle('selected', choice === button));
+          next.disabled = false;
+          if (current < 5) setTimeout(() => showStep(current + 1), 180);
+        });
+      });
+
+      function validateCurrent() {
+        if (current === 1 && !answers.poolType) return false;
+        if (current === 2 && !answers.serviceType) return false;
+        if (current === 3) {
+          const required = [...form.querySelectorAll('[data-step="3"] [required]')];
+          const missing = required.find(field => !field.value.trim());
+          if (missing) { missing.focus(); missing.reportValidity(); return false; }
+        }
+        if (current === 5) {
+          const required = [...form.querySelectorAll('[data-step="5"] [required]')];
+          const missing = required.find(field => !field.value.trim() || (field.type === 'email' && !field.checkValidity()));
+          if (missing) { missing.focus(); missing.reportValidity(); return false; }
+        }
+        return true;
+      }
+
+      next.addEventListener('click', () => {
+        if (!validateCurrent()) return;
+        if (current < 5) { showStep(current + 1); return; }
+        const data = new FormData(form);
+        const extras = data.getAll('extras');
+        const lines = [
+          'POSEIDON POOL CARE — QUOTE ENQUIRY',
+          '',
+          `Pool type: ${answers.poolType || '—'}`,
+          `Service: ${answers.serviceType || '—'}`,
+          `Pool size: ${data.get('poolSize') || '—'}`,
+          `Pool surface: ${data.get('surface') || '—'}`,
+          `Frequency: ${data.get('frequency') || '—'}`,
+          `Suburb: ${data.get('suburb') || '—'}`,
+          `Requested services: ${extras.join(', ') || 'Not specified'}`,
+          `Notes: ${data.get('notes') || '—'}`,
+          '',
+          `Name: ${data.get('name') || '—'}`,
+          `Email: ${data.get('email') || '—'}`,
+          `Phone: ${data.get('phone') || '—'}`
+        ];
+        answers.enquiry = lines.join('\n');
+        showStep('done');
+      });
+
+      back.addEventListener('click', () => { if (current > 1) showStep(current - 1); });
+      document.getElementById('copyEnquiry').addEventListener('click', async () => {
+        const button = document.getElementById('copyEnquiry');
+        try {
+          await navigator.clipboard.writeText(answers.enquiry || '');
+          button.textContent = 'Copied';
+          document.getElementById('formMessage').textContent = 'Your enquiry details have been copied. You can now paste them into an email.';
+        } catch {
+          document.getElementById('formMessage').textContent = answers.enquiry || 'Please try copying your details again.';
+        }
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+      showStep(1);
+    })();
+  </script> 
+</body>
+</html>
